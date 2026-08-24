@@ -1,0 +1,1605 @@
+[
+  {
+    "id": "99de7636b8dfd287",
+    "type": "ui_spacer",
+    "z": "ebb1bf04b463d917",
+    "name": "spacer",
+    "group": "",
+    "order": 3,
+    "width": 8,
+    "height": 1
+  },
+  {
+    "id": "4a704371f50ed292",
+    "type": "ui_spacer",
+    "z": "ebb1bf04b463d917",
+    "name": "spacer",
+    "group": "",
+    "order": 7,
+    "width": 2,
+    "height": 1
+  },
+  {
+    "id": "716182d454052f49",
+    "type": "ui_spacer",
+    "z": "ebb1bf04b463d917",
+    "name": "spacer",
+    "group": "",
+    "order": 9,
+    "width": 4,
+    "height": 1
+  },
+  {
+    "id": "579ef63a3e2f206b",
+    "type": "ui_spacer",
+    "z": "ebb1bf04b463d917",
+    "name": "spacer",
+    "group": "",
+    "order": 11,
+    "width": 8,
+    "height": 1
+  },
+  {
+    "id": "61b2f2333cebd1b6",
+    "type": "ui_spacer",
+    "z": "ebb1bf04b463d917",
+    "name": "spacer",
+    "group": "",
+    "order": 16,
+    "width": 3,
+    "height": 1
+  },
+  {
+    "id": "bf7bf593942d5c1c",
+    "type": "ui_spacer",
+    "z": "ebb1bf04b463d917",
+    "name": "spacer",
+    "group": "",
+    "order": 17,
+    "width": 3,
+    "height": 1
+  },
+  {
+    "id": "814dbd9c72b6a050",
+    "type": "ui_spacer",
+    "z": "ebb1bf04b463d917",
+    "name": "spacer",
+    "group": "",
+    "order": 22,
+    "width": 4,
+    "height": 1
+  },
+  {
+    "id": "c8cffd52c5e6f5a2",
+    "type": "ui_spacer",
+    "z": "ebb1bf04b463d917",
+    "name": "spacer",
+    "group": "",
+    "order": 24,
+    "width": 1,
+    "height": 1
+  },
+  {
+    "id": "f16bb2f0f8a8d2cc",
+    "type": "ui_spacer",
+    "z": "ebb1bf04b463d917",
+    "name": "spacer",
+    "group": "",
+    "order": 26,
+    "width": 5,
+    "height": 1
+  },
+  {
+    "id": "465e336da021704e",
+    "type": "ui_spacer",
+    "z": "ebb1bf04b463d917",
+    "name": "spacer",
+    "group": "8d509e7b0f02781e",
+    "order": 7,
+    "width": 12,
+    "height": 1
+  },
+  {
+    "id": "ddc5e45113651208",
+    "type": "ui_spacer",
+    "z": "ebb1bf04b463d917",
+    "name": "spacer",
+    "group": "41f5788a969586b0",
+    "order": 6,
+    "width": 4,
+    "height": 1
+  },
+  {
+    "id": "4f265f10b2894e8a",
+    "type": "ui_spacer",
+    "z": "ebb1bf04b463d917",
+    "name": "spacer",
+    "group": "ff1eaf62614bdb51",
+    "order": 4,
+    "width": 12,
+    "height": 1
+  },
+  {
+    "id": "cd1afad73d036beb",
+    "type": "ui_spacer",
+    "z": "ebb1bf04b463d917",
+    "name": "spacer",
+    "group": "ff1eaf62614bdb51",
+    "order": 5,
+    "width": 12,
+    "height": 1
+  },
+  {
+    "id": "855ed989af1aff0d",
+    "type": "ui_spacer",
+    "z": "ebb1bf04b463d917",
+    "name": "spacer",
+    "group": "ff1eaf62614bdb51",
+    "order": 6,
+    "width": 12,
+    "height": 1
+  },
+  {
+    "id": "9ce10632cc8dd0d5",
+    "type": "ui_spacer",
+    "z": "ebb1bf04b463d917",
+    "name": "spacer",
+    "group": "ff1eaf62614bdb51",
+    "order": 7,
+    "width": 12,
+    "height": 1
+  },
+  {
+    "id": "08c63dc157015d03",
+    "type": "ui_spacer",
+    "z": "ebb1bf04b463d917",
+    "name": "spacer",
+    "group": "f9926e33c927ed40",
+    "order": 2,
+    "width": 6,
+    "height": 1
+  },
+  {
+    "id": "a4716d2ed75fa47e",
+    "type": "ui_spacer",
+    "z": "ebb1bf04b463d917",
+    "name": "spacer",
+    "group": "f9926e33c927ed40",
+    "order": 4,
+    "width": 6,
+    "height": 1
+  },
+  {
+    "id": "58a794cc0eb7082b",
+    "type": "ui_spacer",
+    "z": "ebb1bf04b463d917",
+    "name": "spacer",
+    "group": "f9926e33c927ed40",
+    "order": 6,
+    "width": 6,
+    "height": 1
+  },
+  {
+    "id": "994b22fb6375dd52",
+    "type": "ui_spacer",
+    "z": "ebb1bf04b463d917",
+    "name": "spacer",
+    "group": "f9926e33c927ed40",
+    "order": 8,
+    "width": 6,
+    "height": 1
+  },
+  {
+    "id": "6f68a5948a4f3013",
+    "type": "ui_spacer",
+    "z": "ebb1bf04b463d917",
+    "name": "spacer",
+    "group": "f9926e33c927ed40",
+    "order": 10,
+    "width": 6,
+    "height": 1
+  },
+  {
+    "id": "b61e4b5b105dd944",
+    "type": "ui_spacer",
+    "z": "ebb1bf04b463d917",
+    "name": "spacer",
+    "group": "f9926e33c927ed40",
+    "order": 12,
+    "width": 6,
+    "height": 1
+  },
+  {
+    "id": "e6b9784f1b39acd3",
+    "type": "s7 in",
+    "z": "ebb1bf04b463d917",
+    "endpoint": "79bb3747698c853f",
+    "mode": "all",
+    "variable": "",
+    "diff": true,
+    "name": "",
+    "x": 160,
+    "y": 380,
+    "wires": [
+      [
+        "ec2077684f15e9d5",
+        "78aa21723bdef19e",
+        "60ce3685e51cbb94",
+        "702fc85ee54b6f42",
+        "637ca72c979e7e1b",
+        "c4d0d3a88c727557"
+      ]
+    ]
+  },
+  {
+    "id": "ec2077684f15e9d5",
+    "type": "function",
+    "z": "ebb1bf04b463d917",
+    "name": "Process Data Router",
+    "func": "// Split PLC data into individual outputs\n\nreturn [\n    { payload: msg.payload.Level },\n    { payload: msg.payload.Pressure },\n    { payload: msg.payload.Temperature },\n    { payload: msg.payload.Pump_In },\n    { payload: msg.payload.Valve_Out },\n    { payload: msg.payload.CoolingFan },\n    { payload: msg.payload.HighLevel },\n    { payload: msg.payload.LowLevel },\n    { payload: msg.payload.HighPressure },\n    { payload: msg.payload.HighTemp }\n];",
+    "outputs": 10,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 500,
+    "y": 380,
+    "wires": [
+      [
+        "5536d5542359bcf0",
+        "c3543edadfd198df"
+      ],
+      [
+        "13f2049ace2b2040",
+        "dcbe758c2b5eb3b8"
+      ],
+      [
+        "560ea0fefc20f3d7",
+        "c359d7a2612ae82e"
+      ],
+      [
+        "866559025742c86a"
+      ],
+      [
+        "034a7e4e22538543"
+      ],
+      [
+        "2e28fec812384be8"
+      ],
+      [
+        "75f661a9036067da"
+      ],
+      [
+        "0b2b460d20d29d88"
+      ],
+      [
+        "57e86326f3c1cca2"
+      ],
+      [
+        "a020065fe6c71d29"
+      ]
+    ]
+  },
+  {
+    "id": "5536d5542359bcf0",
+    "type": "ui_gauge",
+    "z": "ebb1bf04b463d917",
+    "name": "",
+    "group": "8d509e7b0f02781e",
+    "order": 1,
+    "width": 8,
+    "height": 6,
+    "gtype": "gage",
+    "title": "Tank Level",
+    "label": "%",
+    "format": "{{value}}",
+    "min": 0,
+    "max": "100",
+    "colors": [
+      "#00b500",
+      "#e6e600",
+      "#ca3838"
+    ],
+    "seg1": "",
+    "seg2": "",
+    "diff": false,
+    "className": "",
+    "x": 870,
+    "y": 160,
+    "wires": []
+  },
+  {
+    "id": "13f2049ace2b2040",
+    "type": "ui_gauge",
+    "z": "ebb1bf04b463d917",
+    "name": "",
+    "group": "8d509e7b0f02781e",
+    "order": 2,
+    "width": 8,
+    "height": 6,
+    "gtype": "gage",
+    "title": "Tank Pressure",
+    "label": "bar",
+    "format": "{{value}}",
+    "min": 0,
+    "max": "5",
+    "colors": [
+      "#00b500",
+      "#e6e600",
+      "#ca3838"
+    ],
+    "seg1": "",
+    "seg2": "",
+    "diff": false,
+    "className": "",
+    "x": 880,
+    "y": 200,
+    "wires": []
+  },
+  {
+    "id": "560ea0fefc20f3d7",
+    "type": "ui_gauge",
+    "z": "ebb1bf04b463d917",
+    "name": "",
+    "group": "8d509e7b0f02781e",
+    "order": 3,
+    "width": 8,
+    "height": 6,
+    "gtype": "gage",
+    "title": "Tank Temperature",
+    "label": "°C",
+    "format": "{{value}}",
+    "min": 0,
+    "max": "150",
+    "colors": [
+      "#00b500",
+      "#e6e600",
+      "#ca3838"
+    ],
+    "seg1": "",
+    "seg2": "",
+    "diff": false,
+    "className": "",
+    "x": 890,
+    "y": 240,
+    "wires": []
+  },
+  {
+    "id": "866559025742c86a",
+    "type": "ui_led",
+    "z": "ebb1bf04b463d917",
+    "order": 4,
+    "group": "8d509e7b0f02781e",
+    "width": 4,
+    "height": 1,
+    "label": "Pump Running",
+    "labelPlacement": "left",
+    "labelAlignment": "left",
+    "colorForValue": [
+      {
+        "color": "#ff0000",
+        "value": "false",
+        "valueType": "bool"
+      },
+      {
+        "color": "#008000",
+        "value": "true",
+        "valueType": "bool"
+      }
+    ],
+    "allowColorForValueInMessage": false,
+    "shape": "circle",
+    "showGlow": true,
+    "name": "",
+    "x": 850,
+    "y": 300,
+    "wires": []
+  },
+  {
+    "id": "034a7e4e22538543",
+    "type": "ui_led",
+    "z": "ebb1bf04b463d917",
+    "order": 5,
+    "group": "8d509e7b0f02781e",
+    "width": 4,
+    "height": 1,
+    "label": "Outlet Valve",
+    "labelPlacement": "left",
+    "labelAlignment": "left",
+    "colorForValue": [
+      {
+        "color": "#ff0000",
+        "value": "false",
+        "valueType": "bool"
+      },
+      {
+        "color": "#008000",
+        "value": "true",
+        "valueType": "bool"
+      }
+    ],
+    "allowColorForValueInMessage": false,
+    "shape": "circle",
+    "showGlow": true,
+    "name": "",
+    "x": 850,
+    "y": 340,
+    "wires": []
+  },
+  {
+    "id": "2e28fec812384be8",
+    "type": "ui_led",
+    "z": "ebb1bf04b463d917",
+    "order": 6,
+    "group": "8d509e7b0f02781e",
+    "width": 4,
+    "height": 1,
+    "label": "Cooling Fan",
+    "labelPlacement": "left",
+    "labelAlignment": "left",
+    "colorForValue": [
+      {
+        "color": "#ff0000",
+        "value": "false",
+        "valueType": "bool"
+      },
+      {
+        "color": "#008000",
+        "value": "true",
+        "valueType": "bool"
+      }
+    ],
+    "allowColorForValueInMessage": false,
+    "shape": "circle",
+    "showGlow": true,
+    "name": "",
+    "x": 850,
+    "y": 380,
+    "wires": []
+  },
+  {
+    "id": "75f661a9036067da",
+    "type": "ui_led",
+    "z": "ebb1bf04b463d917",
+    "order": 1,
+    "group": "7ed14e6abf53d6cb",
+    "width": 6,
+    "height": 1,
+    "label": "High Level Alarm",
+    "labelPlacement": "left",
+    "labelAlignment": "left",
+    "colorForValue": [
+      {
+        "color": "#ff0000",
+        "value": "true",
+        "valueType": "bool"
+      },
+      {
+        "color": "#008000",
+        "value": "false",
+        "valueType": "bool"
+      }
+    ],
+    "allowColorForValueInMessage": false,
+    "shape": "circle",
+    "showGlow": true,
+    "name": "",
+    "x": 770,
+    "y": 440,
+    "wires": []
+  },
+  {
+    "id": "0b2b460d20d29d88",
+    "type": "ui_led",
+    "z": "ebb1bf04b463d917",
+    "order": 2,
+    "group": "7ed14e6abf53d6cb",
+    "width": 6,
+    "height": 1,
+    "label": "Low Level Alarm",
+    "labelPlacement": "left",
+    "labelAlignment": "left",
+    "colorForValue": [
+      {
+        "color": "#ff0000",
+        "value": "true",
+        "valueType": "bool"
+      },
+      {
+        "color": "#008000",
+        "value": "false",
+        "valueType": "bool"
+      }
+    ],
+    "allowColorForValueInMessage": false,
+    "shape": "circle",
+    "showGlow": true,
+    "name": "",
+    "x": 770,
+    "y": 480,
+    "wires": []
+  },
+  {
+    "id": "57e86326f3c1cca2",
+    "type": "ui_led",
+    "z": "ebb1bf04b463d917",
+    "order": 4,
+    "group": "7ed14e6abf53d6cb",
+    "width": 6,
+    "height": 1,
+    "label": "High Pressure Alarm",
+    "labelPlacement": "left",
+    "labelAlignment": "left",
+    "colorForValue": [
+      {
+        "color": "#ff0000",
+        "value": "true",
+        "valueType": "bool"
+      },
+      {
+        "color": "#008000",
+        "value": "false",
+        "valueType": "bool"
+      }
+    ],
+    "allowColorForValueInMessage": false,
+    "shape": "circle",
+    "showGlow": true,
+    "name": "",
+    "x": 770,
+    "y": 520,
+    "wires": []
+  },
+  {
+    "id": "a020065fe6c71d29",
+    "type": "ui_led",
+    "z": "ebb1bf04b463d917",
+    "order": 3,
+    "group": "7ed14e6abf53d6cb",
+    "width": 6,
+    "height": 1,
+    "label": "High Temperature Alarm",
+    "labelPlacement": "left",
+    "labelAlignment": "left",
+    "colorForValue": [
+      {
+        "color": "#ff0000",
+        "value": "true",
+        "valueType": "bool"
+      },
+      {
+        "color": "#008000",
+        "value": "false",
+        "valueType": "bool"
+      }
+    ],
+    "allowColorForValueInMessage": false,
+    "shape": "circle",
+    "showGlow": true,
+    "name": "",
+    "x": 770,
+    "y": 560,
+    "wires": []
+  },
+  {
+    "id": "1422a53bbc2df1f1",
+    "type": "ui_switch",
+    "z": "ebb1bf04b463d917",
+    "name": "",
+    "label": "Pump Control",
+    "tooltip": "",
+    "group": "41f5788a969586b0",
+    "order": 3,
+    "width": 4,
+    "height": 1,
+    "passthru": true,
+    "decouple": "false",
+    "topic": "Pump_Command",
+    "topicType": "msg",
+    "style": "",
+    "onvalue": "true",
+    "onvalueType": "bool",
+    "onicon": "",
+    "oncolor": "",
+    "offvalue": "false",
+    "offvalueType": "bool",
+    "officon": "",
+    "offcolor": "",
+    "animate": false,
+    "className": "",
+    "x": 1120,
+    "y": 100,
+    "wires": [
+      [
+        "3dccc76b989ee8c6"
+      ]
+    ]
+  },
+  {
+    "id": "b3b050c0c45e7793",
+    "type": "ui_switch",
+    "z": "ebb1bf04b463d917",
+    "name": "",
+    "label": "Manual Mode",
+    "tooltip": "",
+    "group": "41f5788a969586b0",
+    "order": 1,
+    "width": 4,
+    "height": 1,
+    "passthru": true,
+    "decouple": "false",
+    "topic": "Manual_Mode",
+    "topicType": "msg",
+    "style": "",
+    "onvalue": "true",
+    "onvalueType": "bool",
+    "onicon": "",
+    "oncolor": "",
+    "offvalue": "false",
+    "offvalueType": "bool",
+    "officon": "",
+    "offcolor": "",
+    "animate": false,
+    "className": "",
+    "x": 1120,
+    "y": 40,
+    "wires": [
+      [
+        "bb1541a3f58d36c7"
+      ]
+    ]
+  },
+  {
+    "id": "bb1541a3f58d36c7",
+    "type": "s7 out",
+    "z": "ebb1bf04b463d917",
+    "endpoint": "79bb3747698c853f",
+    "variable": "Manual_Mode",
+    "name": "",
+    "x": 1360,
+    "y": 40,
+    "wires": []
+  },
+  {
+    "id": "3dccc76b989ee8c6",
+    "type": "s7 out",
+    "z": "ebb1bf04b463d917",
+    "endpoint": "79bb3747698c853f",
+    "variable": " Pump_Command",
+    "name": "",
+    "x": 1370,
+    "y": 100,
+    "wires": []
+  },
+  {
+    "id": "21e16ba4b3a56af2",
+    "type": "s7 out",
+    "z": "ebb1bf04b463d917",
+    "endpoint": "79bb3747698c853f",
+    "variable": "Valve_Command",
+    "name": "",
+    "x": 1370,
+    "y": 160,
+    "wires": []
+  },
+  {
+    "id": "d082434f96bec40c",
+    "type": "s7 out",
+    "z": "ebb1bf04b463d917",
+    "endpoint": "79bb3747698c853f",
+    "variable": "Fan_Command",
+    "name": "",
+    "x": 1360,
+    "y": 220,
+    "wires": []
+  },
+  {
+    "id": "cecdf57120313074",
+    "type": "ui_switch",
+    "z": "ebb1bf04b463d917",
+    "name": "",
+    "label": "Outlet Valve",
+    "tooltip": "",
+    "group": "41f5788a969586b0",
+    "order": 4,
+    "width": 4,
+    "height": 1,
+    "passthru": true,
+    "decouple": "false",
+    "topic": "Valve_Command",
+    "topicType": "msg",
+    "style": "",
+    "onvalue": "true",
+    "onvalueType": "bool",
+    "onicon": "",
+    "oncolor": "",
+    "offvalue": "false",
+    "offvalueType": "bool",
+    "officon": "",
+    "offcolor": "",
+    "animate": false,
+    "className": "",
+    "x": 1110,
+    "y": 160,
+    "wires": [
+      [
+        "21e16ba4b3a56af2"
+      ]
+    ]
+  },
+  {
+    "id": "faea82c57d17062f",
+    "type": "ui_switch",
+    "z": "ebb1bf04b463d917",
+    "name": "",
+    "label": "Cooling Fan",
+    "tooltip": "",
+    "group": "41f5788a969586b0",
+    "order": 5,
+    "width": 4,
+    "height": 1,
+    "passthru": true,
+    "decouple": "false",
+    "topic": "Fan_Command",
+    "topicType": "msg",
+    "style": "",
+    "onvalue": "true",
+    "onvalueType": "bool",
+    "onicon": "",
+    "oncolor": "",
+    "offvalue": "false",
+    "offvalueType": "bool",
+    "officon": "",
+    "offcolor": "",
+    "animate": false,
+    "className": "",
+    "x": 1110,
+    "y": 220,
+    "wires": [
+      [
+        "d082434f96bec40c"
+      ]
+    ]
+  },
+  {
+    "id": "43c46858a49572e2",
+    "type": "ui_slider",
+    "z": "ebb1bf04b463d917",
+    "name": "",
+    "label": "Level Setpoint",
+    "tooltip": "",
+    "group": "631f4f673ee1537d",
+    "order": 1,
+    "width": 12,
+    "height": 1,
+    "passthru": true,
+    "outs": "all",
+    "topic": "Level_SP",
+    "topicType": "msg",
+    "min": 0,
+    "max": "100",
+    "step": 1,
+    "className": "",
+    "x": 1120,
+    "y": 500,
+    "wires": [
+      [
+        "9b44e276b529d2f0"
+      ]
+    ]
+  },
+  {
+    "id": "9b44e276b529d2f0",
+    "type": "s7 out",
+    "z": "ebb1bf04b463d917",
+    "endpoint": "79bb3747698c853f",
+    "variable": "Level_SP",
+    "name": "",
+    "x": 1360,
+    "y": 500,
+    "wires": []
+  },
+  {
+    "id": "b1c9b437f141c101",
+    "type": "ui_slider",
+    "z": "ebb1bf04b463d917",
+    "name": "",
+    "label": "Temperature Setpoint",
+    "tooltip": "",
+    "group": "631f4f673ee1537d",
+    "order": 2,
+    "width": 12,
+    "height": 1,
+    "passthru": true,
+    "outs": "all",
+    "topic": "Temp_SP",
+    "topicType": "msg",
+    "min": 0,
+    "max": "150",
+    "step": 1,
+    "className": "",
+    "x": 1140,
+    "y": 380,
+    "wires": [
+      [
+        "84d9e85b1038328b"
+      ]
+    ]
+  },
+  {
+    "id": "84d9e85b1038328b",
+    "type": "s7 out",
+    "z": "ebb1bf04b463d917",
+    "endpoint": "79bb3747698c853f",
+    "variable": "Level_SP",
+    "name": "",
+    "x": 1360,
+    "y": 380,
+    "wires": []
+  },
+  {
+    "id": "adf9be1c6688bc65",
+    "type": "ui_slider",
+    "z": "ebb1bf04b463d917",
+    "name": "",
+    "label": "Max Pressure",
+    "tooltip": "",
+    "group": "631f4f673ee1537d",
+    "order": 3,
+    "width": 12,
+    "height": 1,
+    "passthru": true,
+    "outs": "all",
+    "topic": "PressureMAx",
+    "topicType": "msg",
+    "min": 0,
+    "max": "5",
+    "step": "0.1",
+    "className": "",
+    "x": 1120,
+    "y": 440,
+    "wires": [
+      [
+        "db2ff7f8cf66d235"
+      ]
+    ]
+  },
+  {
+    "id": "db2ff7f8cf66d235",
+    "type": "s7 out",
+    "z": "ebb1bf04b463d917",
+    "endpoint": "79bb3747698c853f",
+    "variable": "Level_SP",
+    "name": "",
+    "x": 1360,
+    "y": 440,
+    "wires": []
+  },
+  {
+    "id": "c1b9a60a9f4a6e26",
+    "type": "ui_switch",
+    "z": "ebb1bf04b463d917",
+    "name": "",
+    "label": "Simulation Mode",
+    "tooltip": "",
+    "group": "41f5788a969586b0",
+    "order": 2,
+    "width": 4,
+    "height": 1,
+    "passthru": true,
+    "decouple": "false",
+    "topic": "Manual_Mode",
+    "topicType": "msg",
+    "style": "",
+    "onvalue": "true",
+    "onvalueType": "bool",
+    "onicon": "",
+    "oncolor": "",
+    "offvalue": "false",
+    "offvalueType": "bool",
+    "officon": "",
+    "offcolor": "",
+    "animate": false,
+    "className": "",
+    "x": 1130,
+    "y": 280,
+    "wires": [
+      [
+        "b2d67371c45f830f"
+      ]
+    ]
+  },
+  {
+    "id": "b2d67371c45f830f",
+    "type": "s7 out",
+    "z": "ebb1bf04b463d917",
+    "endpoint": "79bb3747698c853f",
+    "variable": "SimulationEnable",
+    "name": "",
+    "x": 1370,
+    "y": 280,
+    "wires": []
+  },
+  {
+    "id": "c3543edadfd198df",
+    "type": "ui_chart",
+    "z": "ebb1bf04b463d917",
+    "name": "",
+    "group": "ff1eaf62614bdb51",
+    "order": 1,
+    "width": 12,
+    "height": 4,
+    "label": "Tank Level Trend",
+    "chartType": "line",
+    "legend": "false",
+    "xformat": "HH:mm:ss",
+    "interpolate": "linear",
+    "nodata": "",
+    "dot": false,
+    "ymin": "0",
+    "ymax": "100",
+    "removeOlder": "5",
+    "removeOlderPoints": "",
+    "removeOlderUnit": "60",
+    "cutout": 0,
+    "useOneColor": false,
+    "useUTC": false,
+    "colors": [
+      "#1f77b4",
+      "#aec7e8",
+      "#ff7f0e",
+      "#2ca02c",
+      "#98df8a",
+      "#d62728",
+      "#ff9896",
+      "#9467bd",
+      "#c5b0d5"
+    ],
+    "outputs": 1,
+    "useDifferentColor": false,
+    "className": "",
+    "x": 770,
+    "y": 20,
+    "wires": [
+      []
+    ]
+  },
+  {
+    "id": "dcbe758c2b5eb3b8",
+    "type": "ui_chart",
+    "z": "ebb1bf04b463d917",
+    "name": "",
+    "group": "ff1eaf62614bdb51",
+    "order": 2,
+    "width": 12,
+    "height": 4,
+    "label": "Tank Pressure Trend",
+    "chartType": "line",
+    "legend": "false",
+    "xformat": "HH:mm:ss",
+    "interpolate": "linear",
+    "nodata": "",
+    "dot": false,
+    "ymin": "0",
+    "ymax": "5",
+    "removeOlder": "5",
+    "removeOlderPoints": "",
+    "removeOlderUnit": "60",
+    "cutout": 0,
+    "useOneColor": false,
+    "useUTC": false,
+    "colors": [
+      "#1f77b4",
+      "#aec7e8",
+      "#ff7f0e",
+      "#2ca02c",
+      "#98df8a",
+      "#d62728",
+      "#ff9896",
+      "#9467bd",
+      "#c5b0d5"
+    ],
+    "outputs": 1,
+    "useDifferentColor": false,
+    "className": "",
+    "x": 800,
+    "y": 60,
+    "wires": [
+      []
+    ]
+  },
+  {
+    "id": "c359d7a2612ae82e",
+    "type": "ui_chart",
+    "z": "ebb1bf04b463d917",
+    "name": "",
+    "group": "ff1eaf62614bdb51",
+    "order": 3,
+    "width": 12,
+    "height": 4,
+    "label": "Tank Temperature Trend",
+    "chartType": "line",
+    "legend": "false",
+    "xformat": "HH:mm:ss",
+    "interpolate": "linear",
+    "nodata": "",
+    "dot": false,
+    "ymin": "0",
+    "ymax": "150",
+    "removeOlder": "5",
+    "removeOlderPoints": "",
+    "removeOlderUnit": "60",
+    "cutout": 0,
+    "useOneColor": false,
+    "useUTC": false,
+    "colors": [
+      "#1f77b4",
+      "#aec7e8",
+      "#ff7f0e",
+      "#12af12",
+      "#98df8a",
+      "#d62728",
+      "#ff9896",
+      "#9467bd",
+      "#c5b0d5"
+    ],
+    "outputs": 1,
+    "useDifferentColor": false,
+    "className": "",
+    "x": 790,
+    "y": 100,
+    "wires": [
+      []
+    ]
+  },
+  {
+    "id": "1110a1ee4ebc7502",
+    "type": "ui_text",
+    "z": "ebb1bf04b463d917",
+    "group": "f9926e33c927ed40",
+    "order": 3,
+    "width": 6,
+    "height": 1,
+    "name": "",
+    "label": "Simulation Mode",
+    "format": "{{msg.payload.simulation}}",
+    "layout": "row-spread",
+    "className": "",
+    "style": false,
+    "font": "",
+    "fontSize": 16,
+    "color": "#000000",
+    "x": 1150,
+    "y": 700,
+    "wires": []
+  },
+  {
+    "id": "9a31cb11b858a40d",
+    "type": "ui_text",
+    "z": "ebb1bf04b463d917",
+    "group": "f9926e33c927ed40",
+    "order": 5,
+    "width": 6,
+    "height": 1,
+    "name": "",
+    "label": "Control Mode",
+    "format": "{{msg.payload.control}}",
+    "layout": "row-spread",
+    "className": "",
+    "style": false,
+    "font": "",
+    "fontSize": 16,
+    "color": "#000000",
+    "x": 1140,
+    "y": 740,
+    "wires": []
+  },
+  {
+    "id": "f545a4232cec9ce2",
+    "type": "ui_text",
+    "z": "ebb1bf04b463d917",
+    "group": "f9926e33c927ed40",
+    "order": 7,
+    "width": 6,
+    "height": 1,
+    "name": "",
+    "label": "Pump Status",
+    "format": "{{msg.payload.pump}}",
+    "layout": "row-spread",
+    "className": "",
+    "style": false,
+    "font": "",
+    "fontSize": 16,
+    "color": "#000000",
+    "x": 1130,
+    "y": 580,
+    "wires": []
+  },
+  {
+    "id": "b125d56a449bfbf0",
+    "type": "ui_text",
+    "z": "ebb1bf04b463d917",
+    "group": "f9926e33c927ed40",
+    "order": 9,
+    "width": 6,
+    "height": 1,
+    "name": "",
+    "label": "Valve Status",
+    "format": "{{msg.payload.valve}}",
+    "layout": "row-spread",
+    "className": "",
+    "style": false,
+    "font": "",
+    "fontSize": 16,
+    "color": "#000000",
+    "x": 1130,
+    "y": 620,
+    "wires": []
+  },
+  {
+    "id": "ebec51e0b5f3b38d",
+    "type": "ui_text",
+    "z": "ebb1bf04b463d917",
+    "group": "f9926e33c927ed40",
+    "order": 11,
+    "width": 6,
+    "height": 1,
+    "name": "",
+    "label": "Fan Status",
+    "format": "{{msg.payload.fan}}",
+    "layout": "row-spread",
+    "className": "",
+    "style": false,
+    "font": "",
+    "fontSize": 16,
+    "color": "#000000",
+    "x": 1130,
+    "y": 660,
+    "wires": []
+  },
+  {
+    "id": "78aa21723bdef19e",
+    "type": "function",
+    "z": "ebb1bf04b463d917",
+    "name": "System Status Function",
+    "func": "let data = msg.payload;\n\nlet status = {};\n\nstatus.pump = data.Pump_In ? \"RUNNING\" : \"STOPPED\";\nstatus.valve = data.Valve_Out ? \"VALVE OPEN\" : \"VALVE CLOSED\";\nstatus.fan = data.Fan_Command ? \"FAN RUNNING\" : \"FAN STOPPED\";\nstatus.simulation = data.SimulationEnable ? \"SIMULATION MODE\" : \"REAL PLC\";\nstatus.control = data.Manual_Mode ? \"MANUAL MODE\" : \"AUTO MODE\";\n\nmsg.payload = status;\n\nreturn msg;",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 890,
+    "y": 660,
+    "wires": [
+      [
+        "f545a4232cec9ce2",
+        "b125d56a449bfbf0",
+        "ebec51e0b5f3b38d",
+        "1110a1ee4ebc7502",
+        "9a31cb11b858a40d"
+      ]
+    ]
+  },
+  {
+    "id": "c7569810cb85f1c2",
+    "type": "ui_text",
+    "z": "ebb1bf04b463d917",
+    "group": "f9926e33c927ed40",
+    "order": 1,
+    "width": 6,
+    "height": 1,
+    "name": "",
+    "label": "PLC Status",
+    "format": "{{msg.payload}}",
+    "layout": "row-spread",
+    "className": "",
+    "style": false,
+    "font": "",
+    "fontSize": 16,
+    "color": "#000000",
+    "x": 410,
+    "y": 240,
+    "wires": []
+  },
+  {
+    "id": "702fc85ee54b6f42",
+    "type": "function",
+    "z": "ebb1bf04b463d917",
+    "name": "function 1",
+    "func": "msg.payload = \"ONLINE\";\nreturn msg;",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 200,
+    "y": 260,
+    "wires": [
+      [
+        "c7569810cb85f1c2"
+      ]
+    ]
+  },
+  {
+    "id": "60ce3685e51cbb94",
+    "type": "trigger",
+    "z": "ebb1bf04b463d917",
+    "name": "",
+    "op1": "nothing",
+    "op2": "OFFLINE",
+    "op1type": "str",
+    "op2type": "str",
+    "duration": "3",
+    "extend": true,
+    "overrideDelay": false,
+    "units": "s",
+    "reset": "",
+    "bytopic": "all",
+    "topic": "topic",
+    "outputs": 1,
+    "x": 200,
+    "y": 200,
+    "wires": [
+      [
+        "c7569810cb85f1c2"
+      ]
+    ]
+  },
+  {
+    "id": "848917991b5b2305",
+    "type": "influxdb out",
+    "z": "ebb1bf04b463d917",
+    "influxdb": "cae27c20494c5c07",
+    "name": "Tank_Data_Logger",
+    "measurement": "tank_metrics",
+    "precision": "",
+    "retentionPolicy": "",
+    "database": "database",
+    "precisionV18FluxV20": "ms",
+    "retentionPolicyV18Flux": "",
+    "org": "tank-org",
+    "bucket": "tank-data",
+    "x": 630,
+    "y": 720,
+    "wires": []
+  },
+  {
+    "id": "637ca72c979e7e1b",
+    "type": "function",
+    "z": "ebb1bf04b463d917",
+    "name": "Format_Tank_Data",
+    "func": "msg.measurement = \"tank_metrics\";\n\nlet data = {};\n\nif (msg.payload.Level !== undefined) {\n    data.tank_level = msg.payload.Level;\n}\n\nif (msg.payload.Pressure !== undefined) {\n    data.tank_pressure = msg.payload.Pressure;\n}\n\nif (msg.payload.Temperature !== undefined) {\n    data.tank_temperature = msg.payload.Temperature;\n}\n\nif (msg.payload.Pump_In !== undefined) {\n    data.pump_status = msg.payload.Pump_In ? 1 : 0;\n}\n\nif (msg.payload.Valve_Out !== undefined) {\n    data.valve_status = msg.payload.Valve_Out ? 1 : 0;\n}\n\nmsg.payload = data;\n\nreturn msg;",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 370,
+    "y": 720,
+    "wires": [
+      [
+        "848917991b5b2305"
+      ]
+    ]
+  },
+  {
+    "id": "c4d0d3a88c727557",
+    "type": "debug",
+    "z": "ebb1bf04b463d917",
+    "name": "debug 1",
+    "active": false,
+    "tosidebar": true,
+    "console": false,
+    "tostatus": false,
+    "complete": "payload",
+    "targetType": "msg",
+    "statusVal": "",
+    "statusType": "auto",
+    "x": 140,
+    "y": 520,
+    "wires": []
+  },
+  {
+    "id": "19f8a5d2950975fd",
+    "type": "s7 in",
+    "z": "ebb1bf04b463d917",
+    "endpoint": "79bb3747698c853f",
+    "mode": "all",
+    "variable": "",
+    "diff": true,
+    "name": "",
+    "x": 380,
+    "y": 800,
+    "wires": [
+      []
+    ]
+  },
+  {
+    "id": "79bb3747698c853f",
+    "type": "s7 endpoint",
+    "transport": "iso-on-tcp",
+    "address": "YOUR_PLC_IP",
+    "port": "102",
+    "rack": "0",
+    "slot": "1",
+    "localtsaphi": "01",
+    "localtsaplo": "00",
+    "remotetsaphi": "01",
+    "remotetsaplo": "00",
+    "connmode": "rack-slot",
+    "adapter": "",
+    "busaddr": 2,
+    "cycletime": "500",
+    "timeout": "3000",
+    "name": "",
+    "vartable": [
+      {
+        "addr": "DB1,REAL0",
+        "name": "Level"
+      },
+      {
+        "addr": "DB1,REAL4",
+        "name": "Pressure"
+      },
+      {
+        "addr": "DB1,REAL8",
+        "name": "Temperature"
+      },
+      {
+        "addr": "DB1,X14.0",
+        "name": "Pump_In"
+      },
+      {
+        "addr": "DB1,X14.1",
+        "name": "Valve_Out"
+      },
+      {
+        "addr": "DB1,X14.2",
+        "name": "CoolingFan"
+      },
+      {
+        "addr": "DB1,X16.0",
+        "name": "Manual_Mode"
+      },
+      {
+        "addr": "DB1,X18.0",
+        "name": " Pump_Command"
+      },
+      {
+        "addr": "DB1,X18.1",
+        "name": "Fan_Command"
+      },
+      {
+        "addr": "DB1,X18.2",
+        "name": "Valve_Command"
+      },
+      {
+        "addr": "DB1,X56.0",
+        "name": "HighLevel"
+      },
+      {
+        "addr": "DB1,X56.1",
+        "name": "LowLevel"
+      },
+      {
+        "addr": "DB1,X56.2",
+        "name": "HighPressure"
+      },
+      {
+        "addr": "DB1,X56.3",
+        "name": "HighTemp"
+      },
+      {
+        "addr": "DB1,REAL44",
+        "name": "Level_SP"
+      },
+      {
+        "addr": "DB1,REAL48",
+        "name": "Temp_SP"
+      },
+      {
+        "addr": "DB1,REAL52",
+        "name": "PressureMax"
+      },
+      {
+        "addr": "DB1,X16.1",
+        "name": "SimulationEnable"
+      },
+      {
+        "addr": "DB1,REAL20",
+        "name": "Level_Band"
+      },
+      {
+        "addr": "DB1,REAL24",
+        "name": "Temp_Band"
+      },
+      {
+        "addr": "DB1,X178.1",
+        "name": "Heartbeat"
+      }
+    ]
+  },
+  {
+    "id": "43593665f1b74e81",
+    "type": "ui_base",
+    "theme": {
+      "name": "theme-dark",
+      "lightTheme": {
+        "default": "#0094CE",
+        "baseColor": "#0094CE",
+        "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+        "edited": true,
+        "reset": false
+      },
+      "darkTheme": {
+        "default": "#097479",
+        "baseColor": "#097479",
+        "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+        "edited": true,
+        "reset": false
+      },
+      "customTheme": {
+        "name": "Untitled Theme 1",
+        "default": "#4B7930",
+        "baseColor": "#4B7930",
+        "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+      },
+      "themeState": {
+        "base-color": {
+          "default": "#097479",
+          "value": "#097479",
+          "edited": false
+        },
+        "page-titlebar-backgroundColor": {
+          "value": "#097479",
+          "edited": false
+        },
+        "page-backgroundColor": {
+          "value": "#111111",
+          "edited": false
+        },
+        "page-sidebar-backgroundColor": {
+          "value": "#333333",
+          "edited": false
+        },
+        "group-textColor": {
+          "value": "#0eb8c0",
+          "edited": false
+        },
+        "group-borderColor": {
+          "value": "#555555",
+          "edited": false
+        },
+        "group-backgroundColor": {
+          "value": "#333333",
+          "edited": false
+        },
+        "widget-textColor": {
+          "value": "#eeeeee",
+          "edited": false
+        },
+        "widget-backgroundColor": {
+          "value": "#097479",
+          "edited": false
+        },
+        "widget-borderColor": {
+          "value": "#333333",
+          "edited": false
+        },
+        "base-font": {
+          "value": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+        }
+      },
+      "angularTheme": {
+        "primary": "indigo",
+        "accents": "blue",
+        "warn": "red",
+        "background": "grey",
+        "palette": "light"
+      }
+    },
+    "site": {
+      "name": "Tank Control SCADA",
+      "hideToolbar": "false",
+      "allowSwipe": "false",
+      "lockMenu": "false",
+      "allowTempTheme": "true",
+      "dateFormat": "DD/MM/YYYY",
+      "sizes": {
+        "sx": 48,
+        "sy": 48,
+        "gx": 6,
+        "gy": 6,
+        "cx": 6,
+        "cy": 6,
+        "px": 0,
+        "py": 0
+      }
+    }
+  },
+  {
+    "id": "8d509e7b0f02781e",
+    "type": "ui_group",
+    "name": "Process Overview",
+    "tab": "202726e7ae81352d",
+    "order": 1,
+    "disp": true,
+    "width": "24",
+    "collapse": false,
+    "className": ""
+  },
+  {
+    "id": "41f5788a969586b0",
+    "type": "ui_group",
+    "name": "Manual Control",
+    "tab": "202726e7ae81352d",
+    "order": 2,
+    "disp": true,
+    "width": "12",
+    "collapse": false,
+    "className": ""
+  },
+  {
+    "id": "631f4f673ee1537d",
+    "type": "ui_group",
+    "name": "Setpoints",
+    "tab": "202726e7ae81352d",
+    "order": 3,
+    "disp": true,
+    "width": 12,
+    "collapse": false,
+    "className": ""
+  },
+  {
+    "id": "7ed14e6abf53d6cb",
+    "type": "ui_group",
+    "name": "Alarm Panel",
+    "tab": "202726e7ae81352d",
+    "order": 4,
+    "disp": true,
+    "width": "12",
+    "collapse": false,
+    "className": ""
+  },
+  {
+    "id": "ff1eaf62614bdb51",
+    "type": "ui_group",
+    "name": "Trends",
+    "tab": "202726e7ae81352d",
+    "order": 5,
+    "disp": true,
+    "width": "24",
+    "collapse": false,
+    "className": ""
+  },
+  {
+    "id": "f9926e33c927ed40",
+    "type": "ui_group",
+    "name": "System Status",
+    "tab": "202726e7ae81352d",
+    "order": 6,
+    "disp": true,
+    "width": 12,
+    "collapse": false,
+    "className": ""
+  },
+  {
+    "id": "cae27c20494c5c07",
+    "type": "influxdb",
+    "hostname": "127.0.0.1",
+    "port": 8086,
+    "protocol": "http",
+    "database": "database",
+    "name": "Tank_InfluxDB",
+    "usetls": false,
+    "tls": "",
+    "influxdbVersion": "2.0",
+    "url": "http://localhost:8086",
+    "timeout": 10,
+    "rejectUnauthorized": true
+  }
+]
